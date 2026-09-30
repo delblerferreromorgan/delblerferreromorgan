@@ -98,8 +98,6 @@ PROFESSIONAL PROFILE
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=delblerferreromorgan&theme=radical" width="49%" alt="GitHub Statistics">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=delblerferreromorgan&theme=radical" width="49%" alt="Productive Time">
-
 </div>
 
 ---
