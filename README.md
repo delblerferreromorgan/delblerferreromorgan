@@ -86,25 +86,23 @@ PROFESSIONAL PROFILE
 
 <div align="center">
 
-<img src="./profile-summary-card-output/radical/0-profile-details.svg" width="100%" alt="GitHub Profile Details">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=delblerferreromorgan&theme=radical" width="100%" alt="GitHub Profile Details">
 
 <br><br>
 
-<img src="./profile-summary-card-output/radical/1-repos-per-language.svg" width="49%" alt="Repositories per Language">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=delblerferreromorgan&theme=radical" width="49%" alt="Repositories per Language">
 
-<img src="./profile-summary-card-output/radical/2-most-commit-language.svg" width="49%" alt="Most Commit Language">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=delblerferreromorgan&theme=radical" width="49%" alt="Most Commit Language">
 
 <br><br>
 
-<img src="./profile-summary-card-output/radical/3-stats.svg" width="49%" alt="GitHub Statistics">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=delblerferreromorgan&theme=radical" width="49%" alt="GitHub Statistics">
 
-<img src="./profile-summary-card-output/radical/4-productive-time.svg" width="49%" alt="Productive Time">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=delblerferreromorgan&theme=radical" width="49%" alt="Productive Time">
 
 </div>
 
 ---
-
-<div align="center">
 
 ## ⚙️ ENGINEERING × TECHNOLOGY
 
